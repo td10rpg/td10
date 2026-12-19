@@ -29,7 +29,7 @@ A ***Slow*** stretch of river is broad, deep, and patient, and possesses feature
 | Fast   | 6 mph and better | 8-10 mph     | 80+ miles, or 13+ hexes    | Not navigable; portage or haul overland. | 1-in-2 per hex  |
 
 
->**Travel Speed Reference:** Foot travel is 3 mph over an eight-hour day: 24 miles, or 4 hexes, with 5-6 hexes achievable by forced-marched—which induces fatigue. The waterway's advantage is partly speed and partly the longer day: a current works while the crew rests, and the decreased exertion allows for more traveling hours in the day. 
+>**Travel Speed Reference:** Foot travel is 3 mph over a six-hour day: 18 miles, or 3 hexes, with 4-5 hexes achievable by forced march—which induces fatigue. The waterway's advantage is partly speed and partly the longer day: a current works while the crew rests, and the decreased exertion allows for more traveling hours in the day. 
 
 >**Mapping the River:** Note that there are two obvious methods GMs can use to determine the class of the river: the first is to map it out according to the geography of the surrounding country; the second is to roll each hex, and then record the results into your world canon.
 

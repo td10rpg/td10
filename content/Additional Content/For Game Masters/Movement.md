@@ -34,4 +34,4 @@ Considering that the maximum sprint speed for a reasonably fit adult is 15-20 mp
 ### Considerations
 - When it comes to dungeon crawling, the turn exists primarily to signal to GMs when they should check for wandering monsters, or advance any plots being executed by the dungeon's denizens.
 
-[^1]: In the interest of brevity, overland travel is averaged at 2 mph in Fantasy Core; with the addition of [[Encumbrance]] and the [[Downloads|Worldwide Adventure Generator]], travel guidance has been updated.
+[^1]: Overland travel averages 3 mph, or three hexes (18 miles) per day; for hex travel, see [[Encumbrance]] and the [[Downloads|Worldwide Adventure Generator]].
