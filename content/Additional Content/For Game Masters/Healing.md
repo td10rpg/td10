@@ -10,7 +10,7 @@ A character may treat as many patients as there are time and resources available
 ## The Healing Process
 There are generally two kinds of healing: standard and magical.
 ### Standard Healing
-Standard healing is conducted as an Intellect Check (+1 bonus with the *heal* skill) against an average Toughness of 6. A successful heal check usually restores Magic Points and Power Points in addition to Hit Points. This type of healing is restorative in nature and represents such actions as stanching the bleeding, applying a field dressing, washing the wound, etc. Mending the body allows Magic and Power Points to be restored alongside Hit Points, in accordance with Tiny d10's [[Magic|Theory of Magic]].
+Standard healing is conducted as a T5 Intellect Check (if the character possesses the *heal* skill, healing is an automatic success). A successful heal check restores 1-2 Hit Points, Magic Points, and Power Points. This type of healing is restorative in nature and represents such actions as stanching the bleeding, applying a field dressing, washing the wound, etc. Mending the body allows Magic and Power Points to be restored alongside Hit Points, in accordance with Tiny d10's [[Magic|Theory of Magic]].
 ### Magical Healing
 Magical healing is performed through a wide variety of magic types and spells of varying potency. Magical healing typically automatically succeeds but rarely restores Magic Points and Power Points. This type of healing works by magical means and only approximates health, rather than truly restoring it, and so grants only Hit Points without the corresponding vitality.
 
