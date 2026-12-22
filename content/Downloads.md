@@ -26,7 +26,9 @@ Prefer paper? Printed copies of the zines are available in the [[Shop|shop]].
 
 ***[[td10cs-generic-fillable.pdf|Character Sheet (Generic – Fillable)]]*** – a simple, fillable character sheet suitable for all styles of play.
 
-***Reference Sheets*** – four-page, print-at-home references for each *Fantasy Core* class, gathering its abilities, spells, character creation, combat, and advancement on one sheet of paper, backed by the fantasy character sheet [^1].
+***Reference Sheets*** – four-page, print-at-home references for each *Fantasy Core* class and the new Barbarian and Cavalier, gathering its abilities, spells, character creation, combat, and advancement on one sheet of paper, backed by the fantasy character sheet [^1].
+- *[[td10ref-barbarian.pdf|Barbarian Class Reference Sheet]]*
+- *[[td10ref-cavalier.pdf|Cavalier Class Reference Sheet]]*
 - *[[td10ref-cleric.pdf|Cleric Class Reference Sheet]]*
 - *[[td10ref-rogue.pdf|Rogue Class Reference Sheet]]*
 - *[[td10ref-warrior.pdf|Warrior Class Reference Sheet]]*
