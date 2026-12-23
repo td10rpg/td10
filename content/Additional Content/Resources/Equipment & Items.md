@@ -22,6 +22,7 @@ This section extends the list of equipment & items found in [[Downloads#Fantasy|
 | Polearm         | HW        | +1 damage, reach 10 ft.                         | 15 gp    |
 | Shield          | MW        | +1 attack, +1 toughness                         | 15 gp    |
 | Shortsword      | LW        | +1 attack                                       | 7 gp     |
+| Spear           | MW        | +1 attack, reach 10 ft.                         | 15 gp    |
 | Warhammer       | HW        | +1 damage, ignores Toughness bonuses from armor | 15 gp    |
 | Dagger          | LW        | Can be thrown (range 20 ft.), easily concealed  | 2 gp     |
 | Battleaxe       | HW        | +1 attack, +2 damage                            | 30 gp    |
