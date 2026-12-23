@@ -367,7 +367,7 @@ The Officer's Armory is usually stocked with standard arms and armor (as appropr
 | Roll | Item                                                            |
 | ---- | --------------------------------------------------------------- |
 | 1-6  | Nothing unusual available (standard issue only)                 |
-| 7    | *MW spear* (+1 attack; reach 10 ft.)                            |
+| 7    | *MW spear* (+1 attack, +1 damage; reach 10 ft.)                 |
 | 8    | *MW crossbow* (+1 attack)                                       |
 | 9    | *Reinforced shield* (+1 toughness)                              |
 | 10   | *Heartfire* (as per the Reliquary), or 1 spell scroll (2gp)     |
