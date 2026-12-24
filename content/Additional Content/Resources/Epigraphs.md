@@ -4,7 +4,7 @@ title: Epigraphs
 ---
 Every epigraph in the Tiny d10 books, with links to public domain editions of the works they come from.
 ## Fantasy Core
-### Fantasy Core Rules
+### Fantasy Rules
 > _Adventures come to the adventurous, and mysterious things fall in the way of those who, with wonder and imagination, are on the watch for them._
 >
 > – Algernon Blackwood, "The Insanity of Jones" (1907), in [_Four Weird Tales_](https://www.gutenberg.org/ebooks/16726)

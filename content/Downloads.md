@@ -7,8 +7,8 @@ If you're new to the system, it's recommended that you begin with Fantasy Core�
 
 Prefer paper? Printed copies of the zines are available in the [[Shop|shop]].
 ## Fantasy
-***[[td10fc.pdf|Fantasy Core]]*** – the complete Tiny d10 tabletop role-playing game system, styled in the fantasy tradition and consisting of three books: *Fantasy Core Rules*, *Fantasy Monsters*, and the one-shot adventure, *The Broken Light*! Each book is also available as a print-at-home zine:
-- *[[td10fc-rules-zine.pdf|Fantasy Core Rules]]* (28 pages)
+***[[td10fc.pdf|Fantasy Core]]*** – the complete Tiny d10 tabletop role-playing game system, styled in the fantasy tradition and consisting of three books: *Fantasy Rules*, *Fantasy Monsters*, and the one-shot adventure, *The Broken Light*! Each book is also available as a print-at-home zine:
+- *[[td10fc-rules-zine.pdf|Fantasy Rules]]* (28 pages)
 - *[[td10fc-monsters-zine.pdf|Fantasy Monsters]]* (48 pages)
 - *[[td10fc-tbl-zine.pdf|The Broken Light]]* (20 pages)
 
