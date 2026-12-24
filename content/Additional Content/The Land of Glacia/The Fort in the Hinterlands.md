@@ -176,7 +176,7 @@ Here, adventurers may trade equipment, goods, and valuables (-10% of their value
 | Rucksack      | 3sp  | Lantern           | 15cp |
 | Rope (100’)   | 5cp  | Oil flask         | 1sp  |
 | Tinder box    | 1sp  | Rations (1 week)  | 3sp  |
-| Thieves’ kit  | 1gp  | Torches (5)       | 10cp |
+| Thief’s kit  | 1gp  | Torches (5)       | 10cp |
 | Water skin    | 1sp  | Cloak             | 25cp |
 | Ten-foot pole | 15cp | Cookware          | 4sp  |
 | Deck of cards | 6cp  | Pipe (w/ tobacco) | 2sp  |

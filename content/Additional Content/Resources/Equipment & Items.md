@@ -46,7 +46,7 @@ This section extends the list of equipment & items found in [[Downloads#Fantasy|
 | Spell scroll          | Contains one spell; single-use; read aloud     | 5-10 gp  |
 | Strength potion       | Grants +1 power for 1d10 rounds                | 8 gp     |
 | Ten-foot pole         | +1 to perception checks to detect traps        | 5 sp     |
-| Thieves’ kit          | Contains lock-picking tools                    | 10 gp    |
+| Thief’s kit          | Contains lock-picking tools                    | 10 gp    |
 | Rope (50 ft.)         | Essential for climbing and traversal           | 7 sp     |
 | Lantern               | Illuminates 30 ft., burns for 6 hours          | 2 gp     |
 | Firestarter Kit       | Essential for lighting fires in all conditions | 5 sp     |
