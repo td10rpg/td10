@@ -13,6 +13,7 @@ Prefer paper? Printed copies of the zines are available in the [[Shop|shop]].
 - *[[td10fc-tbl-zine.pdf|The Broken Light]]* (20 pages)
 
 >**Note:** The first-edition print of *Fantasy Core* can be found for sale (at cost) [here](https://www.lulu.com/shop/aaron-carlson/tiny-d10-fantasy-core/paperback/product-vwmmgk.html)!
+
 ***[[td10fro.pdf|Fantasy Rules Omnibus]]*** – every rule in *Fantasy Core* and its supplements, gathered into one 42-page reference with a full index and a one-page quick reference. A living work, updated semi-regularly!
 ### Zines
 ***The Little Book of Primal Magics*** – a 20-page ([[td10pm-zine.pdf|print-at-home]] or [[td10pm.pdf|electronic PDF]]) zine that introduces two new classes, eight new races, additional rules, and more!
